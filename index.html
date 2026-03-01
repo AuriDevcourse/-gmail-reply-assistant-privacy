@@ -14,21 +14,21 @@
 </head>
 <body>
   <h1>Privacy Policy — Auri's Email Replier</h1>
-  <p class="updated">Last updated: February 27, 2026</p>
+  <p class="updated">Last updated: March 1, 2026</p>
 
-  <h2>What the extension does</h2>
-  <p>Auri's Email Replier is a Chrome extension that reads your recent Gmail inbox, analyzes your writing tone from sent emails, and creates AI-generated reply drafts using the Anthropic Claude API.</p>
+  <h2>About this extension</h2>
+  <p>Auri's Email Replier is an internal Chrome extension built primarily for our team. It reads your recent Gmail inbox, analyzes your writing tone from sent emails, and creates AI-generated reply drafts using a third-party AI API. The extension is distributed via the Chrome Web Store to simplify updates and ensure all team members are running the latest version.</p>
 
   <h2>Data we access</h2>
   <ul>
     <li><strong>Gmail messages</strong> — We read your recent inbox messages and sent emails to generate reply drafts and learn your tone of voice. Access is provided through Google OAuth2 with the <code>gmail.readonly</code> and <code>gmail.compose</code> scopes.</li>
     <li><strong>Google account email</strong> — Used to identify your account within the extension.</li>
-    <li><strong>Anthropic API key</strong> — You provide your own API key, which is stored locally in Chrome extension storage.</li>
+    <li><strong>AI API key</strong> — You provide your own API key, which is stored locally in Chrome extension storage.</li>
   </ul>
 
   <h2>How data is processed</h2>
   <ul>
-    <li>Email content (subject, snippet, body) is sent to the <strong>Anthropic Claude API</strong> to generate reply drafts and analyze your writing tone.</li>
+    <li>Email content (subject, snippet, body) is sent to a <strong>third-party AI API</strong> to generate reply drafts and analyze your writing tone.</li>
     <li>All processing happens on-demand or via a periodic background check (every minute).</li>
     <li>Generated drafts are saved directly to your Gmail Drafts folder via the Gmail API.</li>
   </ul>
@@ -37,12 +37,12 @@
   <ul>
     <li>Your API key, tone profile, activity log, and settings are stored <strong>locally</strong> in Chrome's <code>chrome.storage.local</code> on your device.</li>
     <li>No data is stored on any server we operate.</li>
-    <li>Email content sent to Anthropic is subject to <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic's Privacy Policy</a>.</li>
+    <li>Email content sent to the AI provider is subject to that provider's own privacy policy.</li>
   </ul>
 
   <h2>Data sharing</h2>
   <ul>
-    <li>We do <strong>not</strong> sell, share, or transfer your data to any third party, except as needed to provide the service (sending email content to Anthropic's API for AI processing).</li>
+    <li>We do <strong>not</strong> sell, share, or transfer your data to any third party, except as needed to provide the service (sending email content to a third-party AI API for processing).</li>
     <li>We do <strong>not</strong> use your data for advertising or analytics.</li>
   </ul>
 
@@ -56,6 +56,6 @@
   <p>We may update this policy from time to time. The "last updated" date at the top will reflect any changes.</p>
 
   <h2>Contact</h2>
-  <p>If you have questions about this privacy policy, contact: <strong>aurimas.baciauskas@gmail.com</strong></p>
+  <p>If you have questions about this privacy policy, contact: <strong>baciauskas.aurimas@gmail.com</strong></p>
 </body>
 </html>
